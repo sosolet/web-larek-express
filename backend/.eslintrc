@@ -39,8 +39,8 @@
     "@typescript-eslint/no-unused-vars": [
       "error",
       {
-        "args": "all",
-        "argsIgnorePattern": "^_",
+        "args": "after-used",
+        "argsIgnorePattern": "^next$",
         "varsIgnorePattern": "^_",
         "caughtErrorsIgnorePattern": "^_"
       }
